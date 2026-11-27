@@ -93,7 +93,6 @@ function renderEdition() {
       line.append(german, buttons);
       block.append(line);
       const note = element("p", "", "sentence-note");
-      block.append(note);
 
       for (const [code, lang, label, translation] of [
         ["EN", "en", "英语", sentence[1]], ["CN", "zh-CN", "中文", sentence[2]]
@@ -116,6 +115,7 @@ function renderEdition() {
         buttons.append(button);
         block.append(translated);
       }
+      block.append(note);
       chapter.append(block);
     });
     body.append(chapter);
@@ -129,6 +129,7 @@ function renderEdition() {
   }));
   const isLast = editionIndex === editions.length - 1;
   byId("next").disabled = isLast;
+  byId("nextEnd").hidden = isLast;
   byId("previous").hidden = editionIndex === 0;
   byId("editionStatus").textContent = isLast
     ? `第 ${editionIndex + 1} 篇，共 ${editions.length} 篇。本日简报已读至最后一篇。`
@@ -159,7 +160,9 @@ levels.forEach(button => button.addEventListener("click", () => {
   try { localStorage.setItem("morgenbrief-level", level); } catch {}
   renderLevel();
 }));
-byId("next").addEventListener("click", () => changeEdition(editionIndex + 1));
+for (const id of ["next", "nextEnd"]) {
+  byId(id).addEventListener("click", () => changeEdition(editionIndex + 1));
+}
 byId("previous").addEventListener("click", () => changeEdition(0));
 addEventListener("scroll", updateProgress, {passive:true});
 addEventListener("resize", updateProgress);
