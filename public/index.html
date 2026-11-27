@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="用德语阅读当日德国新闻，按句展开英语和中文翻译。">
 <title>Morgenbrief · 德国新闻简报</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap">
 <link rel="stylesheet" href="style.css">
 <script type="module" src="reader-controller.js"></script>
 </head>
@@ -13,12 +16,14 @@
 <main id="top" class="wrap">
 <section class="hero" aria-labelledby="title">
 <div class="hero-copy"><div class="kicker"><span></span><span id="issue"></span></div><h1 id="title" lang="de"></h1><p id="subtitle"></p><div id="metadata" class="metadata"></div></div>
-<figure><img src="berlin.jpg" alt="德国柏林国会大厦，编辑配图"><figcaption>BERLIN, DEUTSCHLAND</figcaption></figure>
+<figure><img src="berlin.webp" fetchpriority="high" alt="德国柏林国会大厦，编辑配图"><figcaption>BERLIN, DEUTSCHLAND</figcaption></figure>
 </section>
 <div class="layout">
-<article id="article"><div class="article-head"><div><div class="eyebrow">DIE TAGESLEKTÜRE</div><h2>今日简报</h2></div><span class="original">DE <span>德语原文</span></span></div><div id="readerFeedback" class="reader-feedback" hidden><span id="readerFeedbackText" role="status"></span> <button id="readerRetry" type="button" hidden>重试</button></div><div id="body"></div></article>
+<article id="article"><div class="article-head"><div><div class="eyebrow">DIE TAGESLEKTÜRE</div><h2>今日简报</h2></div><span class="original">DE <span>德语原文</span></span></div>
+<div class="translation-bar" role="group" aria-label="全文翻译"><strong>全文翻译</strong><div class="translation-actions"><button id="allEn" class="all-translation" type="button" aria-pressed="false" aria-controls="body" disabled>EN 英文</button><button id="allCn" class="all-translation" type="button" aria-pressed="false" aria-controls="body" disabled>CN 中文</button></div></div>
+<div id="readerFeedback" class="reader-feedback" hidden><span id="readerFeedbackText" role="status"></span> <button id="readerRetry" type="button" hidden>重试</button></div><div id="body"></div></article>
 <aside aria-label="阅读设置和目录">
-<div class="panel"><h2>阅读设置</h2><p class="label">德语等级</p><div class="levels" role="group" aria-label="德语等级"><button data-level="B2">B2</button><button data-level="C1">C1</button></div><p class="help" id="levelHelp"></p><div class="divider"></div><p class="label">逐句翻译</p><p class="help">点击句末的 EN 或 CN 展开对应翻译。</p><div class="reading"><span>阅读进度</span><span id="percent">0%</span></div><progress id="progress" max="100" value="0" aria-label="阅读进度"></progress></div>
+<div class="panel"><h2>阅读设置</h2><p class="label">德语等级</p><div class="levels" role="group" aria-label="德语等级"><button type="button" data-level="A1" aria-pressed="false">A1</button><button type="button" data-level="A2" aria-pressed="false">A2</button><button type="button" data-level="B1" aria-pressed="false">B1</button><button type="button" data-level="B2" aria-pressed="false">B2</button><button type="button" data-level="C1" aria-pressed="false">C1</button></div><p class="help" id="levelHelp"></p><div class="divider"></div><div class="reading"><span>阅读进度</span><span id="percent">0%</span></div><progress id="progress" max="100" value="0" aria-label="阅读进度"></progress></div>
 <div class="panel contents"><h2>本期目录</h2><div id="contents"></div><a class="study-link" href="#study">学习总结</a></div>
 <div class="edition-actions"><button id="next" class="next">下一篇简报</button><button id="previous" class="previous" hidden>上一篇简报</button><p id="editionStatus" role="status"></p></div>
 </aside>

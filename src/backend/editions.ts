@@ -27,6 +27,21 @@ export const catalog = [
                 "highlight": "der Ausgaben von rund 556 Milliarden Euro vorsieht",
                 "kind": "clause",
                 "note": "der 指代阳性单数 den Bundeshaushalt，在关系从句里作主语。"
+              },
+              "A1": {
+                "highlight": "Berlin",
+                "kind": "vocabulary",
+                "note": "柏林"
+              },
+              "A2": {
+                "highlight": "hat der Bundestag",
+                "kind": "vocabulary",
+                "note": "联邦议院已……"
+              },
+              "B1": {
+                "highlight": "den Bundeshaushalt für 2027 beschlossen",
+                "kind": "collocation",
+                "note": "通过 2027 年联邦预算"
               }
             }
           },
@@ -46,6 +61,21 @@ export const catalog = [
                 "highlight": "wobei Arbeitsminister Alexander Schweitzer die vorgezogene Rente für langjährig Versicherte im Kern erhalten will",
                 "kind": "clause",
                 "note": "wobei 引出补充说明，解释协商中的具体主张。"
+              },
+              "A1": {
+                "highlight": "Rente",
+                "kind": "vocabulary",
+                "note": "养老金"
+              },
+              "A2": {
+                "highlight": "der Etat feststeht",
+                "kind": "vocabulary",
+                "note": "预算已经定下"
+              },
+              "B1": {
+                "highlight": "Während der Etat feststeht",
+                "kind": "collocation",
+                "note": "这里用 während 对比两项进展"
               }
             }
           },
@@ -65,6 +95,21 @@ export const catalog = [
                 "highlight": "eine befristete Senkung",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Getränke",
+                "kind": "vocabulary",
+                "note": "饮料"
+              },
+              "A2": {
+                "highlight": "Bei den Steuern",
+                "kind": "vocabulary",
+                "note": "在税收方面"
+              },
+              "B1": {
+                "highlight": "eine Abgabe auf zuckerhaltige Getränke",
+                "kind": "collocation",
+                "note": "对含糖饮料征收的费用"
               }
             }
           },
@@ -84,6 +129,21 @@ export const catalog = [
                 "highlight": "weil die Mitgliedstaaten in zentralen Fragen zu weit auseinanderlagen",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Gespräche",
+                "kind": "vocabulary",
+                "note": "谈话、谈判"
+              },
+              "A2": {
+                "highlight": "zu Ende",
+                "kind": "vocabulary",
+                "note": "结束"
+              },
+              "B1": {
+                "highlight": "weil die Mitgliedstaaten",
+                "kind": "collocation",
+                "note": "weil 引出结束的原因"
               }
             }
           },
@@ -103,6 +163,21 @@ export const catalog = [
                 "highlight": "zur Debatte",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Parteien",
+                "kind": "vocabulary",
+                "note": "政党"
+              },
+              "A2": {
+                "highlight": "es Streit",
+                "kind": "vocabulary",
+                "note": "发生争议"
+              },
+              "B1": {
+                "highlight": "zur Debatte",
+                "kind": "collocation",
+                "note": "处于讨论之中，常说 zur Debatte stehen"
               }
             }
           },
@@ -122,6 +197,21 @@ export const catalog = [
                 "highlight": "der Verband werde von der CDU gesteuert",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Juden",
+                "kind": "vocabulary",
+                "note": "犹太人"
+              },
+              "A2": {
+                "highlight": "den Vorwurf",
+                "kind": "vocabulary",
+                "note": "这项指责"
+              },
+              "B1": {
+                "highlight": "den Vorwurf von AfD-Chefin Alice Weidel entschieden zurück",
+                "kind": "collocation",
+                "note": "归在可分动词 wies … zurück 下理解"
               }
             }
           }
@@ -147,6 +237,21 @@ export const catalog = [
                 "highlight": "obwohl im Herbst normalerweise mehr Bewegung zu erwarten ist",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "November",
+                "kind": "vocabulary",
+                "note": "十一月"
+              },
+              "A2": {
+                "highlight": "im Herbst",
+                "kind": "vocabulary",
+                "note": "在秋天"
+              },
+              "B1": {
+                "highlight": "obwohl im Herbst",
+                "kind": "collocation",
+                "note": "obwohl 表示「尽管」"
               }
             }
           },
@@ -166,6 +271,21 @@ export const catalog = [
                 "highlight": "lag 2025 im Schnitt bei",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Menschen",
+                "kind": "vocabulary",
+                "note": "人们"
+              },
+              "A2": {
+                "highlight": "bei zwölf Prozent",
+                "kind": "vocabulary",
+                "note": "为百分之十二"
+              },
+              "B1": {
+                "highlight": "Ihre Arbeitslosenquote lag 2025 im Schnitt bei zwölf Prozent",
+                "kind": "collocation",
+                "note": "lag … bei 用于报告统计数值"
               }
             }
           },
@@ -185,6 +305,21 @@ export const catalog = [
                 "highlight": "um dem Mangel an qualifizierten Arbeitskräften zu begegnen",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Unternehmen",
+                "kind": "vocabulary",
+                "note": "企业"
+              },
+              "A2": {
+                "highlight": "Arbeitskräften",
+                "kind": "vocabulary",
+                "note": "劳动力"
+              },
+              "B1": {
+                "highlight": "um dem Mangel an qualifizierten Arbeitskräften zu begegnen",
+                "kind": "collocation",
+                "note": "um … zu 表目的，动词用不定式"
               }
             }
           },
@@ -204,6 +339,21 @@ export const catalog = [
                 "highlight": "wobei auch die Automatisierung eine Rolle spielen soll",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Stellen",
+                "kind": "vocabulary",
+                "note": "岗位"
+              },
+              "A2": {
+                "highlight": "mehreren Tausend Stellen",
+                "kind": "vocabulary",
+                "note": "数千个岗位"
+              },
+              "B1": {
+                "highlight": "Medienberichten zufolge",
+                "kind": "collocation",
+                "note": "据媒体报道，zufolge 放在第三格名词后"
               }
             }
           },
@@ -223,6 +373,21 @@ export const catalog = [
                 "highlight": "während Anleger die Nachhaltigkeit des KI-Booms im Blick behielten",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Börse",
+                "kind": "vocabulary",
+                "note": "证券交易所"
+              },
+              "A2": {
+                "highlight": "stieg der DAX",
+                "kind": "vocabulary",
+                "note": "DAX 指数上涨"
+              },
+              "B1": {
+                "highlight": "während Anleger",
+                "kind": "collocation",
+                "note": "这里的 während 引出同时发生的事"
               }
             }
           },
@@ -242,6 +407,21 @@ export const catalog = [
                 "highlight": "mit einem Rekordumsatz",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "umsatz",
+                "kind": "vocabulary",
+                "note": "销售额，见词尾 -umsatz"
+              },
+              "A2": {
+                "highlight": "rund um den Black Friday",
+                "kind": "vocabulary",
+                "note": "在黑色星期五前后"
+              },
+              "B1": {
+                "highlight": "mit einem Rekordumsatz",
+                "kind": "collocation",
+                "note": "rechnen mit 表示预计，mit 后接第三格"
               }
             }
           }
@@ -267,6 +447,21 @@ export const catalog = [
                 "highlight": "an Bedeutung",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Einkauf",
+                "kind": "vocabulary",
+                "note": "购物"
+              },
+              "A2": {
+                "highlight": "mögliche Risiken",
+                "kind": "vocabulary",
+                "note": "潜在风险"
+              },
+              "B1": {
+                "highlight": "weisen auf mögliche Risiken hin",
+                "kind": "collocation",
+                "note": "auf etwas hinweisen 表示提醒注意某事"
               }
             }
           },
@@ -286,6 +481,21 @@ export const catalog = [
                 "highlight": "wenn KI-generierte Inhalte mit menschlichen Werken konkurrieren",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Werken",
+                "kind": "vocabulary",
+                "note": "作品，复数第三格"
+              },
+              "A2": {
+                "highlight": "menschlichen Werken",
+                "kind": "vocabulary",
+                "note": "人创作的作品"
+              },
+              "B1": {
+                "highlight": "wenn KI-generierte Inhalte",
+                "kind": "collocation",
+                "note": "这里的 wenn 表示条件"
               }
             }
           },
@@ -305,6 +515,21 @@ export const catalog = [
                 "highlight": "die Familien vor neue Betreuungsprobleme stellen",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Familien",
+                "kind": "vocabulary",
+                "note": "家庭"
+              },
+              "A2": {
+                "highlight": "in den Blick",
+                "kind": "vocabulary",
+                "note": "进入视野"
+              },
+              "B1": {
+                "highlight": "die Familien vor neue Betreuungsprobleme stellen",
+                "kind": "collocation",
+                "note": "die 引导关系从句，指代 Schließungen"
               }
             }
           },
@@ -324,6 +549,21 @@ export const catalog = [
                 "highlight": "eine Abschiedstournee",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Musiker",
+                "kind": "vocabulary",
+                "note": "音乐家"
+              },
+              "A2": {
+                "highlight": "plant eine Abschiedstournee",
+                "kind": "vocabulary",
+                "note": "计划举行告别巡演"
+              },
+              "B1": {
+                "highlight": "richtet sich der Blick bereits auf 2027",
+                "kind": "collocation",
+                "note": "sich richten auf 表示注意力转向"
               }
             }
           }
@@ -349,6 +589,21 @@ export const catalog = [
                 "highlight": "den Verkehr",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Schnee",
+                "kind": "vocabulary",
+                "note": "雪"
+              },
+              "A2": {
+                "highlight": "mehr als 400",
+                "kind": "vocabulary",
+                "note": "超过 400"
+              },
+              "B1": {
+                "highlight": "führten im Süden Bayerns zu",
+                "kind": "collocation",
+                "note": "führen zu 表示造成某个结果"
               }
             }
           },
@@ -368,6 +623,21 @@ export const catalog = [
                 "highlight": "mit höheren Preisen",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Seite",
+                "kind": "vocabulary",
+                "note": "一面、方面"
+              },
+              "A2": {
+                "highlight": "mit höheren Preisen",
+                "kind": "vocabulary",
+                "note": "价格更高"
+              },
+              "B1": {
+                "highlight": "allerdings mit höheren Preisen",
+                "kind": "collocation",
+                "note": "allerdings 表示转折或保留"
               }
             }
           },
@@ -387,6 +657,21 @@ export const catalog = [
                 "highlight": "bei der die konservative Volkspartei gute Chancen hat",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Spanien",
+                "kind": "vocabulary",
+                "note": "西班牙"
+              },
+              "A2": {
+                "highlight": "gute Chancen",
+                "kind": "vocabulary",
+                "note": "有很大希望"
+              },
+              "B1": {
+                "highlight": "gute Chancen hat, stärkste Kraft zu werden",
+                "kind": "collocation",
+                "note": "zu 不定式说明有望做成的事"
               }
             }
           },
@@ -406,6 +691,21 @@ export const catalog = [
                 "highlight": "nachdem erste Untersuchungen auf ein geringes Umweltrisiko hindeuteten",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "meer",
+                "kind": "vocabulary",
+                "note": "海，见 Mittelmeer「地中海」"
+              },
+              "A2": {
+                "highlight": "nach dem Kentern",
+                "kind": "vocabulary",
+                "note": "倾覆之后"
+              },
+              "B1": {
+                "highlight": "nachdem erste Untersuchungen",
+                "kind": "collocation",
+                "note": "nachdem 引出的事件先发生"
               }
             }
           }
@@ -435,6 +735,24 @@ export const catalog = [
               "term": "die Bergung",
               "explanation": "打捞或救援。本文指倾覆油轮的打捞。"
             }
+          ],
+          "A1": [
+            {
+              "term": "der Schnee",
+              "explanation": "雪"
+            }
+          ],
+          "A2": [
+            {
+              "term": "der Einkauf",
+              "explanation": "购物"
+            }
+          ],
+          "B1": [
+            {
+              "term": "der Arbeitsmarkt",
+              "explanation": "劳动力市场"
+            }
           ]
         }
       },
@@ -459,6 +777,24 @@ export const catalog = [
             {
               "term": "jemandem / einer Sache begegnen",
               "explanation": "遇到某人，或应对某事。第三格 dem Mangel 指短缺问题。"
+            }
+          ],
+          "A1": [
+            {
+              "term": "Getränke kaufen",
+              "explanation": "买饮料"
+            }
+          ],
+          "A2": [
+            {
+              "term": "eine Tournee planen",
+              "explanation": "安排巡演"
+            }
+          ],
+          "B1": [
+            {
+              "term": "zu Ende gehen",
+              "explanation": "结束。新闻中可说 die Gespräche gingen zu Ende。"
             }
           ]
         }
@@ -485,6 +821,24 @@ export const catalog = [
               "term": "vorzeitig",
               "explanation": "早于原定时间。vorzeitig zu Ende gehen 指提前结束。"
             }
+          ],
+          "A1": [
+            {
+              "term": "hoch",
+              "explanation": "高的。höher 表示更高。"
+            }
+          ],
+          "A2": [
+            {
+              "term": "schwierig",
+              "explanation": "困难的。eine schwierige Lage 表示困难处境。"
+            }
+          ],
+          "B1": [
+            {
+              "term": "zuckerhaltig",
+              "explanation": "含糖的。zuckerhaltige Getränke 指含糖饮料。"
+            }
           ]
         }
       },
@@ -509,6 +863,24 @@ export const catalog = [
             {
               "term": "间接引语中的第一虚拟式",
               "explanation": "werde … gesteuert 转述魏德尔的指控。werde 是 werden 的第一虚拟式。"
+            }
+          ],
+          "A1": [
+            {
+              "term": "und",
+              "explanation": "连接并列成分，如 Schnee und Glätte。"
+            }
+          ],
+          "A2": [
+            {
+              "term": "weil",
+              "explanation": "表示「因为」，动词一般放句末。"
+            }
+          ],
+          "B1": [
+            {
+              "term": "obwohl",
+              "explanation": "表示「尽管」，用于表达预期与现实之间的反差。"
             }
           ]
         }
@@ -555,6 +927,21 @@ export const catalog = [
                 "highlight": "während die Reallöhne im Freistaat stiegen",
                 "kind": "clause",
                 "note": "während 可以表示同步发生，也可以像这里一样突出两种不同走向。"
+              },
+              "A1": {
+                "highlight": "Flughäfen",
+                "kind": "vocabulary",
+                "note": "机场，复数"
+              },
+              "A2": {
+                "highlight": "die Passagierzahlen",
+                "kind": "vocabulary",
+                "note": "旅客人数"
+              },
+              "B1": {
+                "highlight": "gingen die Passagierzahlen",
+                "kind": "collocation",
+                "note": "可分动词 zurückgehen「下降」，zurück 在分句末尾"
               }
             }
           },
@@ -574,6 +961,21 @@ export const catalog = [
                 "highlight": "dass die Tafeln in der Region sehr unterschiedlich aufgestellt sind",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Region",
+                "kind": "vocabulary",
+                "note": "地区"
+              },
+              "A2": {
+                "highlight": "berichtet der WDR",
+                "kind": "vocabulary",
+                "note": "西德广播电台报道"
+              },
+              "B1": {
+                "highlight": "dass die Tafeln in der Region sehr unterschiedlich aufgestellt sind",
+                "kind": "collocation",
+                "note": "dass 从句说明报道的内容"
               }
             }
           },
@@ -593,6 +995,21 @@ export const catalog = [
                 "highlight": "nach WDR-Informationen",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Brüder",
+                "kind": "vocabulary",
+                "note": "兄弟"
+              },
+              "A2": {
+                "highlight": "Deutschland verlassen",
+                "kind": "vocabulary",
+                "note": "离开德国"
+              },
+              "B1": {
+                "highlight": "müssen die Brüder",
+                "kind": "collocation",
+                "note": "müssen 是情态动词，主要动词 verlassen 在句末"
               }
             }
           },
@@ -612,6 +1029,21 @@ export const catalog = [
                 "highlight": "nachdem in einer ehemaligen Schule ein Toter gefunden worden war",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Polizei",
+                "kind": "vocabulary",
+                "note": "警察"
+              },
+              "A2": {
+                "highlight": "ehemaligen Schule",
+                "kind": "vocabulary",
+                "note": "以前的学校"
+              },
+              "B1": {
+                "highlight": "nahm die Polizei einen Fünfzehnjährigen fest",
+                "kind": "collocation",
+                "note": "festnehmen 是可分动词"
               }
             }
           },
@@ -631,6 +1063,21 @@ export const catalog = [
                 "highlight": "während wegen des Verdachts der Spionage ermittelt wird",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "bleibt",
+                "kind": "vocabulary",
+                "note": "留下、继续处于"
+              },
+              "A2": {
+                "highlight": "frühere BND-Präsident",
+                "kind": "vocabulary",
+                "note": "前联邦情报局局长"
+              },
+              "B1": {
+                "highlight": "wegen des Verdachts der Spionage",
+                "kind": "collocation",
+                "note": "这里 wegen 后接第二格"
               }
             }
           }
@@ -656,6 +1103,21 @@ export const catalog = [
                 "highlight": "ein zweiter Platz",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Sport",
+                "kind": "vocabulary",
+                "note": "体育"
+              },
+              "A2": {
+                "highlight": "ein zweiter Platz",
+                "kind": "vocabulary",
+                "note": "第二名"
+              },
+              "B1": {
+                "highlight": "gelang der Berlinerin",
+                "kind": "collocation",
+                "note": "gelingen 的受益者用第三格"
               }
             }
           },
@@ -675,6 +1137,21 @@ export const catalog = [
                 "highlight": "vor deren wirtschaftlichen Folgen für die dritte Liga der DFB warnt",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Fußball",
+                "kind": "vocabulary",
+                "note": "足球"
+              },
+              "A2": {
+                "highlight": "die dritte Liga",
+                "kind": "vocabulary",
+                "note": "第三级联赛"
+              },
+              "B1": {
+                "highlight": "über eine Reform diskutiert",
+                "kind": "collocation",
+                "note": "diskutieren über 表示讨论某个主题"
               }
             }
           },
@@ -694,6 +1171,21 @@ export const catalog = [
                 "highlight": "im Mittelpunkt der Berichterstattung",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "München",
+                "kind": "vocabulary",
+                "note": "慕尼黑"
+              },
+              "A2": {
+                "highlight": "beim Verein",
+                "kind": "vocabulary",
+                "note": "在俱乐部里，beim 是 bei dem 的缩写"
+              },
+              "B1": {
+                "highlight": "im Mittelpunkt der Berichterstattung",
+                "kind": "collocation",
+                "note": "处于报道的焦点"
               }
             }
           },
@@ -713,6 +1205,21 @@ export const catalog = [
                 "highlight": "ins Finale der Deutschen Turnliga",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Finale",
+                "kind": "vocabulary",
+                "note": "决赛"
+              },
+              "A2": {
+                "highlight": "nach einer starken Saison",
+                "kind": "vocabulary",
+                "note": "在表现出色的一个赛季后"
+              },
+              "B1": {
+                "highlight": "ins Finale der Deutschen Turnliga",
+                "kind": "collocation",
+                "note": "ins 是 in das 的缩写，这里表示进入决赛"
               }
             }
           },
@@ -732,6 +1239,21 @@ export const catalog = [
                 "highlight": "auf die Rückkehr",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Bremen",
+                "kind": "vocabulary",
+                "note": "不来梅"
+              },
+              "A2": {
+                "highlight": "die Rückkehr",
+                "kind": "vocabulary",
+                "note": "回归"
+              },
+              "B1": {
+                "highlight": "setzt in Bremen auf die Rückkehr",
+                "kind": "collocation",
+                "note": "auf etwas setzen 表示寄希望于某事"
               }
             }
           }
@@ -757,6 +1279,21 @@ export const catalog = [
                 "highlight": "als künftiger Präsident",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Präsident",
+                "kind": "vocabulary",
+                "note": "主席、行长"
+              },
+              "A2": {
+                "highlight": "als künftiger Präsident",
+                "kind": "vocabulary",
+                "note": "作为未来的行长"
+              },
+              "B1": {
+                "highlight": "ist Pablo Hernández de Cos",
+                "kind": "collocation",
+                "note": "找句首 ist，再找句末 vorgesehen"
               }
             }
           },
@@ -776,6 +1313,21 @@ export const catalog = [
                 "highlight": "der bei der Präsidentschaftswahl antreten soll",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "professor",
+                "kind": "vocabulary",
+                "note": "教授，见 Chemieprofessor「化学教授」"
+              },
+              "A2": {
+                "highlight": "einen Chemieprofessor nominiert",
+                "kind": "vocabulary",
+                "note": "提名了一位化学教授"
+              },
+              "B1": {
+                "highlight": "der bei der Präsidentschaftswahl antreten soll",
+                "kind": "collocation",
+                "note": "der 指化学教授，情态动词 soll 在句末"
               }
             }
           },
@@ -795,6 +1347,21 @@ export const catalog = [
                 "highlight": "an die Spitze der Regierung",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Sohn",
+                "kind": "vocabulary",
+                "note": "儿子"
+              },
+              "A2": {
+                "highlight": "des früheren Präsidenten",
+                "kind": "vocabulary",
+                "note": "前总统的"
+              },
+              "B1": {
+                "highlight": "an die Spitze der Regierung",
+                "kind": "collocation",
+                "note": "走到政府的最高位置"
               }
             }
           },
@@ -814,6 +1381,21 @@ export const catalog = [
                 "highlight": "ohne dass die Labour-Partei selbst auf eine Mehrheit kommt",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Partei",
+                "kind": "vocabulary",
+                "note": "政党"
+              },
+              "A2": {
+                "highlight": "ihre Mehrheit verloren",
+                "kind": "vocabulary",
+                "note": "失去了多数席位"
+              },
+              "B1": {
+                "highlight": "ohne dass die Labour-Partei",
+                "kind": "collocation",
+                "note": "ohne dass 引出没有发生的情况"
               }
             }
           },
@@ -833,6 +1415,21 @@ export const catalog = [
                 "highlight": "über die Gewalt radikaler Siedler",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Israel",
+                "kind": "vocabulary",
+                "note": "以色列"
+              },
+              "A2": {
+                "highlight": "über die Gewalt",
+                "kind": "vocabulary",
+                "note": "关于暴力"
+              },
+              "B1": {
+                "highlight": "die politische Auseinandersetzung",
+                "kind": "collocation",
+                "note": "指政治争论或交锋"
               }
             }
           }
@@ -858,6 +1455,21 @@ export const catalog = [
                 "highlight": "eine erste Einigung über die Anhebung des Mindestlohns erzielt",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Protesten",
+                "kind": "vocabulary",
+                "note": "抗议，复数第三格"
+              },
+              "A2": {
+                "highlight": "eine erste Einigung",
+                "kind": "vocabulary",
+                "note": "初步达成的一致"
+              },
+              "B1": {
+                "highlight": "wurde nach Protesten",
+                "kind": "collocation",
+                "note": "找 wurde 和句末 erzielt，合起来构成过去时被动"
               }
             }
           },
@@ -877,6 +1489,21 @@ export const catalog = [
                 "highlight": "schwächer entwickelt",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "woche",
+                "kind": "vocabulary",
+                "note": "周，见 Handelswoche「交易周」"
+              },
+              "A2": {
+                "highlight": "ersten Handelswoche",
+                "kind": "vocabulary",
+                "note": "第一个交易周"
+              },
+              "B1": {
+                "highlight": "hat sich die Aktie von Anthropic",
+                "kind": "collocation",
+                "note": "和 schwächer entwickelt 连读，指股价表现转弱"
               }
             }
           },
@@ -896,6 +1523,21 @@ export const catalog = [
                 "highlight": "dass sich die Ernährungslage in fünf Ländern gefährlich zuspitzt",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Ländern",
+                "kind": "vocabulary",
+                "note": "国家，复数第三格"
+              },
+              "A2": {
+                "highlight": "in fünf Ländern",
+                "kind": "vocabulary",
+                "note": "在五个国家"
+              },
+              "B1": {
+                "highlight": "dass sich die Ernährungslage in fünf Ländern gefährlich zuspitzt",
+                "kind": "collocation",
+                "note": "dass 从句说明警告的内容"
               }
             }
           },
@@ -915,6 +1557,21 @@ export const catalog = [
                 "highlight": "die unter der Herrschaft der Taliban arbeiten",
                 "kind": "clause",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Alltag",
+                "kind": "vocabulary",
+                "note": "日常生活"
+              },
+              "A2": {
+                "highlight": "unter der Herrschaft",
+                "kind": "vocabulary",
+                "note": "在……统治下"
+              },
+              "B1": {
+                "highlight": "die unter der Herrschaft der Taliban arbeiten",
+                "kind": "collocation",
+                "note": "关系从句修饰 Polizistinnen"
               }
             }
           },
@@ -934,6 +1591,21 @@ export const catalog = [
                 "highlight": "zu Flugausfällen",
                 "kind": "collocation",
                 "note": ""
+              },
+              "A1": {
+                "highlight": "Flug",
+                "kind": "vocabulary",
+                "note": "航班，见 Flugausfällen「航班取消」"
+              },
+              "A2": {
+                "highlight": "schwere Unwetter",
+                "kind": "vocabulary",
+                "note": "严重的恶劣天气"
+              },
+              "B1": {
+                "highlight": "führten schwere Unwetter an Thanksgiving zu",
+                "kind": "collocation",
+                "note": "führen zu 表示导致某种结果"
               }
             }
           }
@@ -963,6 +1635,24 @@ export const catalog = [
               "term": "die Ernährungslage",
               "explanation": "粮食或营养状况。Lage 表示形势。"
             }
+          ],
+          "A1": [
+            {
+              "term": "die Schule",
+              "explanation": "学校"
+            }
+          ],
+          "A2": [
+            {
+              "term": "die Wahl",
+              "explanation": "选举，见 Präsidentschaftswahl。"
+            }
+          ],
+          "B1": [
+            {
+              "term": "die Mehrheit",
+              "explanation": "多数，政治新闻里常指多数席位。"
+            }
           ]
         }
       },
@@ -987,6 +1677,24 @@ export const catalog = [
             {
               "term": "vor Folgen warnen",
               "explanation": "警告后果。vor 后接第三格。"
+            }
+          ],
+          "A1": [
+            {
+              "term": "ins Finale gehen",
+              "explanation": "进入决赛。"
+            }
+          ],
+          "A2": [
+            {
+              "term": "Deutschland verlassen",
+              "explanation": "离开德国。verlassen 后直接接宾语。"
+            }
+          ],
+          "B1": [
+            {
+              "term": "über eine Reform diskutieren",
+              "explanation": "讨论改革。über 后用第四格。"
             }
           ]
         }
@@ -1013,6 +1721,24 @@ export const catalog = [
               "term": "spektakulär",
               "explanation": "引人瞩目的。nach einem spektakulären Börsenstart 中为第三格词尾 -en。"
             }
+          ],
+          "A1": [
+            {
+              "term": "schwer",
+              "explanation": "严重的。schwere Unwetter 意为恶劣天气。"
+            }
+          ],
+          "A2": [
+            {
+              "term": "ehemalig",
+              "explanation": "以前的。eine ehemalige Schule 指以前的学校。"
+            }
+          ],
+          "B1": [
+            {
+              "term": "künftig",
+              "explanation": "未来的。künftiger Präsident 指即将上任的行长或主席。"
+            }
           ]
         }
       },
@@ -1037,6 +1763,24 @@ export const catalog = [
             {
               "term": "ohne dass + 动词后置",
               "explanation": "表示相伴的情况没有发生。新西兰执政联盟失去多数席位，工党也没有取得多数。"
+            }
+          ],
+          "A1": [
+            {
+              "term": "und",
+              "explanation": "并列列举时连接最后两项。"
+            }
+          ],
+          "A2": [
+            {
+              "term": "dass",
+              "explanation": "接在 berichten 或 warnen 后，引出报道或警告的内容。"
+            }
+          ],
+          "B1": [
+            {
+              "term": "während",
+              "explanation": "引出同期发生的事，也可用来对比两个变化。"
             }
           ]
         }

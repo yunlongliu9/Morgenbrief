@@ -11,8 +11,12 @@ test("Node serves the frontend and both non-overlapping editions through the API
 
   const page = await fetch(base + "/");
   assert.equal(page.status, 200);
-  assert.match(await page.text(), /type="module" src="reader-controller\.js"/);
-  for (const file of ["reader-controller.js", "reader-view.js", "edition-client.js", "style.css", "berlin.jpg"]) {
+  const html = await page.text();
+  assert.match(html, /type="module" src="reader-controller\.js"/);
+  const levels = ["A1", "A2", "B1", "B2", "C1"];
+  assert.deepEqual([...html.matchAll(/data-level="([^"]+)"/g)].map(([, level]) => level), levels);
+  for (const id of ["allEn", "allCn"]) assert.ok(html.includes('id="' + id + '"'));
+  for (const file of ["reader-controller.js", "style.css", "berlin.webp"]) {
     const asset = await fetch(base + "/" + file);
     assert.equal(asset.status, 200, file);
     assert.ok((await asset.arrayBuffer()).byteLength > 0, file);
@@ -37,13 +41,18 @@ test("Node serves the frontend and both non-overlapping editions through the API
   assert.equal(new Set([...firstSentences, ...secondSentences].map(sentence => sentence.german)).size, 40);
   for (const sentence of [...firstSentences, ...secondSentences]) {
     assert.ok(sentence.translations.EN && sentence.translations.CN);
-    for (const level of ["B2", "C1"]) {
+    for (const level of levels) {
       assert.ok(sentence.annotations[level].highlight);
       assert.ok(sentence.german.includes(sentence.annotations[level].highlight));
     }
   }
   assert.equal(first.edition.study.length, 4);
-  assert.notDeepEqual(first.edition.study[0].entries.B2, first.edition.study[0].entries.C1);
+  for (const { edition } of [first, second]) {
+    for (const { entries } of edition.study) {
+      for (const level of levels) assert.ok(entries[level].length, level);
+      assert.equal(new Set(levels.map(level => JSON.stringify(entries[level]))).size, levels.length);
+    }
+  }
 
   assert.equal((await fetch(base + "/api/editions/missing")).status, 404);
   assert.equal((await fetch(base + "/api/editions?date=2026-02-31")).status, 400);
